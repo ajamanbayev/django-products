@@ -1,0 +1,278 @@
+{
+  "categories": [
+    {"name": "Tents and shelters", "slug": "tents"},
+    {"name": "Sleep systems", "slug": "sleep"},
+    {"name": "Camp kitchen", "slug": "kitchen"},
+    {"name": "Packs and bags", "slug": "packs"},
+    {"name": "Footwear", "slug": "footwear"},
+    {"name": "Lighting", "slug": "lighting"},
+    {"name": "Navigation", "slug": "navigation"}
+  ],
+  "tags": [
+    {"name": "Waterproof", "slug": "waterproof"},
+    {"name": "Ultralight", "slug": "ultralight"},
+    {"name": "Family", "slug": "family"},
+    {"name": "Winter", "slug": "winter"},
+    {"name": "3-season", "slug": "3-season"},
+    {"name": "Budget", "slug": "budget"},
+    {"name": "Premium", "slug": "premium"},
+    {"name": "Beginner", "slug": "beginner"},
+    {"name": "Compact", "slug": "compact"},
+    {"name": "Kids", "slug": "kids"},
+    {"name": "Dog-friendly", "slug": "dog-friendly"}
+  ],
+  "products": [
+    {
+      "name": "Ridgeline 2",
+      "slug": "ridgeline-2",
+      "category": "tents",
+      "tags": ["ultralight", "3-season", "waterproof"],
+      "description": "A freestanding backpacking tent with a full-coverage rainfly, taped seams, and a vestibule large enough for wet boots. Two doors keep condensation off the inner mesh."
+    },
+    {
+      "name": "Meadow Dome 4",
+      "slug": "meadow-dome-4",
+      "category": "tents",
+      "tags": ["family", "3-season"],
+      "description": "A cabin-style family tent with standing height, two rooms, and a screened porch for muddy shoes. Color-coded poles make a first pitch straightforward."
+    },
+    {
+      "name": "Whiteout 3",
+      "slug": "whiteout-3",
+      "category": "tents",
+      "tags": ["winter", "premium", "waterproof"],
+      "description": "A four-season mountaineering tent built for snow load. Geodesic poles, a low profile, and a snow skirt keep spindrift out of the sleeping area."
+    },
+    {
+      "name": "Pocket Bivy",
+      "slug": "pocket-bivy",
+      "category": "tents",
+      "tags": ["ultralight", "waterproof", "compact"],
+      "description": "A waterproof bivy sack that stuffs into a jacket pocket. Use it as emergency shelter or as a rain cover over a sleeping bag on a dry night."
+    },
+    {
+      "name": "Trail Tarp 3x3",
+      "slug": "trail-tarp-3x3",
+      "category": "tents",
+      "tags": ["beginner", "budget", "compact"],
+      "description": "A square silnylon tarp with reinforced guy points. Pitch it as a rain awning over a picnic table or as a simple A-frame over a bivy."
+    },
+    {
+      "name": "Cirrus Quilt",
+      "slug": "cirrus-quilt",
+      "category": "sleep",
+      "tags": ["ultralight", "3-season", "compact"],
+      "description": "A 20°F down quilt with a pad attachment system. The open back saves weight for side sleepers who already carry an insulated pad."
+    },
+    {
+      "name": "Polar Mummy",
+      "slug": "polar-mummy",
+      "category": "sleep",
+      "tags": ["winter", "premium"],
+      "description": "A boxed-wall down mummy rated to -15°C. A draft collar and insulated hood keep heat in on exposed winter camps."
+    },
+    {
+      "name": "Cub Sleeping Bag",
+      "slug": "cub-sleeping-bag",
+      "category": "sleep",
+      "tags": ["kids", "family", "budget"],
+      "description": "A shorter synthetic bag sized for children. The zipper is oversized so small hands can open it without help, and the lining is easy to wipe clean."
+    },
+    {
+      "name": "Ridge Foam Pad",
+      "slug": "ridge-foam-pad",
+      "category": "sleep",
+      "tags": ["budget", "beginner"],
+      "description": "A closed-cell foam pad that cannot puncture. Strap it outside a pack; it also works as a sit pad during lunch stops."
+    },
+    {
+      "name": "Nimbus Insulated Pad",
+      "slug": "nimbus-insulated-pad",
+      "category": "sleep",
+      "tags": ["compact", "3-season", "premium"],
+      "description": "An inflatable sleeping pad with reflective insulation and a quiet fabric face. The included pump sack keeps moisture from your breath out of the valves."
+    },
+    {
+      "name": "Kettle Pot 750",
+      "slug": "kettle-pot-750",
+      "category": "kitchen",
+      "tags": ["ultralight", "compact"],
+      "description": "A titanium pot sized for one person. The lid doubles as a frying pan, and the folding handles stay cool enough to grip without a cloth."
+    },
+    {
+      "name": "Camp Skillet 10",
+      "slug": "camp-skillet-10",
+      "category": "kitchen",
+      "tags": ["family"],
+      "description": "A carbon-steel skillet for cooking breakfast for four. The helper handle makes it easier to lift off a two-burner stove with a full load of potatoes."
+    },
+    {
+      "name": "Gale Stove",
+      "slug": "gale-stove",
+      "category": "kitchen",
+      "tags": ["compact", "3-season"],
+      "description": "A canister stove with a windscreen built into the burner head. It boils a litre quickly even when the picnic table is exposed to afternoon gusts."
+    },
+    {
+      "name": "Vault Canister",
+      "slug": "vault-canister",
+      "category": "kitchen",
+      "tags": ["waterproof"],
+      "description": "A bear-resistant food canister with a lid that needs a coin to open. The walls are opaque so animals cannot see the food inside."
+    },
+    {
+      "name": "Nesting Bowl Set",
+      "slug": "nesting-bowl-set",
+      "category": "kitchen",
+      "tags": ["compact", "budget", "family"],
+      "description": "Four collapsible silicone bowls that nest into one another. They survive being dropped on granite and pack flat in a family cook kit."
+    },
+    {
+      "name": "Thru Pack 50",
+      "slug": "thru-pack-50",
+      "category": "packs",
+      "tags": ["ultralight", "3-season"],
+      "description": "A 50-litre pack with a removable lid and a hip belt that actually carries weight. Side pockets fit a bottle without taking the pack off."
+    },
+    {
+      "name": "Hauler 70",
+      "slug": "hauler-70",
+      "category": "packs",
+      "tags": ["family", "premium"],
+      "description": "A 70-litre expedition pack for carrying group gear. The divider keeps a wet tent away from dry clothes, and the haul loops work as a duffel in town."
+    },
+    {
+      "name": "Daypack 20",
+      "slug": "daypack-20",
+      "category": "packs",
+      "tags": ["beginner", "budget", "compact"],
+      "description": "A simple daypack for trailheads and city walks. A hydration sleeve and a zippered lid pocket cover the basics without extra straps."
+    },
+    {
+      "name": "Dry Sack 15",
+      "slug": "dry-sack-15",
+      "category": "packs",
+      "tags": ["waterproof", "compact"],
+      "description": "A roll-top dry bag for clothes and electronics. The welded seams stay dry in a canoe splash, and the bright lining makes small items easy to find."
+    },
+    {
+      "name": "Trail Pup Pack",
+      "slug": "trail-pup-pack",
+      "category": "packs",
+      "tags": ["dog-friendly", "compact"],
+      "description": "A saddlebag pack sized for dogs who like to carry their own kibble. Padded straps sit behind the shoulders so the load does not rub."
+    },
+    {
+      "name": "Creek Runner",
+      "slug": "creek-runner",
+      "category": "footwear",
+      "tags": ["waterproof", "3-season"],
+      "description": "A trail-running shoe with a waterproof membrane and a rock plate. Drain ports let water out after a creek crossing instead of holding it in the sock."
+    },
+    {
+      "name": "Frost Boot",
+      "slug": "frost-boot",
+      "category": "footwear",
+      "tags": ["winter", "waterproof", "premium"],
+      "description": "An insulated winter boot with a gaiter hook and aggressive lugs. The lining stays warm in packed snow without needing a second pair of socks."
+    },
+    {
+      "name": "Camp Slide",
+      "slug": "camp-slide",
+      "category": "footwear",
+      "tags": ["budget", "beginner"],
+      "description": "A simple camp sandal for evenings around the fire. The sole grips wet picnic-table wood, and the strap dries quickly after a wash."
+    },
+    {
+      "name": "Cub Hiker",
+      "slug": "cub-hiker",
+      "category": "footwear",
+      "tags": ["kids", "family"],
+      "description": "A kids hiking shoe with a wide toe box and a hook-and-loop strap. Reinforced rubber at the toe survives dragging over roots."
+    },
+    {
+      "name": "Beam 400",
+      "slug": "beam-400",
+      "category": "lighting",
+      "tags": ["compact", "beginner"],
+      "description": "A 400-lumen headlamp with a red night mode. The battery pack sits at the back of the strap so the lamp does not tip forward on a hat brim."
+    },
+    {
+      "name": "Porch Lantern",
+      "slug": "porch-lantern",
+      "category": "lighting",
+      "tags": ["family"],
+      "description": "A rechargeable lantern that hangs from a tent loop. Warm light fills a family tent without the harsh beam of a headlamp in someone's eyes."
+    },
+    {
+      "name": "Signal Beacon",
+      "slug": "signal-beacon",
+      "category": "lighting",
+      "tags": ["compact", "waterproof", "premium"],
+      "description": "A waterproof emergency beacon with a strobe and a whistle clip. Keep it in a lid pocket; it floats if dropped in a lake."
+    },
+    {
+      "name": "Baseplate Compass",
+      "slug": "baseplate-compass",
+      "category": "navigation",
+      "tags": ["beginner", "budget"],
+      "description": "A clear baseplate compass with a declination scale. Use it with a paper map when phones lose signal in a canyon."
+    },
+    {
+      "name": "Ridge GPS",
+      "slug": "ridge-gps",
+      "category": "navigation",
+      "tags": ["premium"],
+      "description": "A handheld GPS that stores topographic maps offline. The screen stays readable in bright sun, and the unit runs for a weekend on two AA cells."
+    },
+    {
+      "name": "Paper Map Kit",
+      "slug": "paper-map-kit",
+      "category": "navigation",
+      "tags": ["beginner", "family"],
+      "description": "A waterproof map case, grease pencil, and a local topographic sheet. Practice route finding with children before relying on a phone."
+    },
+    {
+      "name": "Guyline Kit",
+      "slug": "guyline-kit",
+      "category": "tents",
+      "tags": ["beginner", "budget", "compact"],
+      "description": "Reflective guyline, tensioners, and spare stakes. Replace a snapped cord after wind without walking back to the trailhead shop."
+    },
+    {
+      "name": "Pillow Stuff Sack",
+      "slug": "pillow-stuff-sack",
+      "category": "sleep",
+      "tags": ["ultralight", "compact", "budget"],
+      "description": "A stuff sack with a brushed face that becomes a camp pillow when filled with spare clothes. The roll-top keeps the filling dry."
+    },
+    {
+      "name": "Coffee Press Mug",
+      "slug": "coffee-press-mug",
+      "category": "kitchen",
+      "tags": ["compact", "beginner"],
+      "description": "An insulated mug with a built-in coffee press. Brew in camp without packing a separate plunger, then close the lid for the walk out."
+    },
+    {
+      "name": "Bottle Filter",
+      "slug": "bottle-filter",
+      "category": "kitchen",
+      "tags": ["compact", "waterproof", "beginner"],
+      "description": "A squeeze filter that threads onto a standard bottle. It removes protozoa from stream water and backflushes in a few seconds."
+    },
+    {
+      "name": "Rain Cover 50",
+      "slug": "rain-cover-50",
+      "category": "packs",
+      "tags": ["waterproof", "budget"],
+      "description": "A pack rain cover with reflective hits and a drain grommet. Stretch it over a 50-litre pack when the forecast turns during a ridge walk."
+    },
+    {
+      "name": "Gaiter Pair",
+      "slug": "gaiter-pair",
+      "category": "footwear",
+      "tags": ["waterproof", "winter"],
+      "description": "Knee-high gaiters that keep snow and scree out of boots. A lace hook and instep strap stay put on steep descents."
+    }
+  ]
+}

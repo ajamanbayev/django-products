@@ -1,0 +1,19 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}Trailhead Catalog{% endblock %}</title>
+  <link rel="stylesheet" href="{% static 'catalog/catalog.css' %}?v=2">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="{% url 'catalog:product_list' %}">Trailhead Catalog</a>
+    <p class="tagline">Find outdoor gear by what it does, even if you do not know the name.</p>
+  </header>
+  <main>
+    {% block content %}{% endblock %}
+  </main>
+</body>
+</html>
